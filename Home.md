@@ -1,1 +1,1 @@
-Welcome to the portfolio-website wiki!
+[Notes](https://github.com/iuloshi/portfolio-website/wiki/Portfolio-website-notes)
