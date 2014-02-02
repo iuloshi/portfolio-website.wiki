@@ -41,6 +41,7 @@ http://www.wearetelegraph.com/
 ### Portfolio projects
 * Web
   * HMDA site
+  * CFPB gh.io site
   * Timeline portfolio website
 * Digital 
   * Daily Wonder graphics
