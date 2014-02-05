@@ -1,3 +1,6 @@
+# Table of contents
+https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links
+
 # Notes 
 * MOBILE FIRST!
   * Websites that use hamburger icon to show/hide main nav even on desktop
@@ -8,7 +11,7 @@
 * Too many portfolio sites with images of aerial workspaces
 * Use of photography distracting to main portfolio content?
 
-### Sections
+# Sections
 * Portfolio
   * Tiled projects with click-through image gallery (meh)
     * Hover with project title/more info
@@ -22,7 +25,7 @@
 * Process?
 * Client testimonials? (Nice-to-have)
 
-### Portfolio projects
+# Portfolio projects
 * Web
   * HMDA site
   * CFPB gh.io site
