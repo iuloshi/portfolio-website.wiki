@@ -1,4 +1,4 @@
-##### [Reference & Inspiration links](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
+##### [Cool stuff](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
 
 ##### [Work-In-Progress, yo](https://github.com/iuloshi/portfolio-website/wiki/Progress)
 
