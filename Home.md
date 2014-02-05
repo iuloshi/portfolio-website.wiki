@@ -1,19 +1,3 @@
-# Inspiration
-
-http://rafaltomal.com/
-* Background graphics transform as user scrolls down page to next section
-
-http://tiltedsquare.com/
-* "What Can I Do For You" section
-
-http://www.wearetelegraph.com/
-* Side nav structure
-
-***
-
-
-
-
 # Notes 
 * MOBILE FIRST!
   * Websites that use hamburger icon to show/hide main nav even on desktop
