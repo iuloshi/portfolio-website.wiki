@@ -1,4 +1,6 @@
-# Creative Directors
+# Design/Creative Directors
+
+# Hiring Managers
 
 # Recruiters
 
