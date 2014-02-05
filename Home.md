@@ -1,6 +1,6 @@
-### [Reference & Inspiration links](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
+##### [Reference & Inspiration links](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
 
-### [Work-In-Progress, yo](https://github.com/iuloshi/portfolio-website/wiki/Progress)
+##### [Work-In-Progress, yo](https://github.com/iuloshi/portfolio-website/wiki/Progress)
 
 # Notes 
 * MOBILE FIRST!
