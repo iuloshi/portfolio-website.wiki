@@ -8,8 +8,8 @@ http://responsive.gs/
 
 ## Tympanus demos
 
-http://tympanus.net/Development/DotNavigationStyles/
-* Navigation dots
+http://tympanus.net/codrops/2013/05/07/a-collection-of-page-transitions/
+* Page transitions, especially top to bottom and bottom to top
 
 http://tympanus.net/codrops/2013/10/03/a-collection-of-separator-styles/
 * Section dividers
@@ -17,9 +17,15 @@ http://tympanus.net/codrops/2013/10/03/a-collection-of-separator-styles/
 http://tympanus.net/codrops/2013/07/16/on-scroll-header-effects/
 * Sticky top header on-scroll effects
 
+http://tympanus.net/Development/DotNavigationStyles/
+* Navigation dots
+
 http://tympanus.net/Development/CreativeButtons/
 * Button styles and hover animations! 
 * Outlined square button with fill on hover
+
+http://tympanus.net/codrops/2013/05/30/simple-icon-hover-effects/
+* Icon hover effects
 
 ***
 
