@@ -1,5 +1,7 @@
 ### [Reference & Inspiration links](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
 
+### [Work-In-Progress, yo](https://github.com/iuloshi/portfolio-website/wiki/Progress)
+
 # Notes 
 * MOBILE FIRST!
   * Websites that use hamburger icon to show/hide main nav even on desktop
