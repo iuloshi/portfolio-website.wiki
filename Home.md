@@ -1,4 +1,4 @@
-### [Reference & Inspiration](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
+### [Reference & Inspiration links](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
 
 # Notes 
 * MOBILE FIRST!
