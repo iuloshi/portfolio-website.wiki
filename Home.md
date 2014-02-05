@@ -1,6 +1,6 @@
 ##### [Cool stuff](https://github.com/iuloshi/portfolio-website/wiki/Reference-and-Inspiration-links)
-
 ##### [Work-In-Progress, yo](https://github.com/iuloshi/portfolio-website/wiki/Progress)
+##### [Thinking about users](https://github.com/iuloshi/portfolio-website/wiki/User-personas)
 
 # Notes 
 * MOBILE FIRST!
