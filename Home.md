@@ -27,6 +27,19 @@
 * Client testimonials? (Nice-to-have)
 
 # Portfolio projects
+1. HMDA site
+1. CFPB gh.io site (later)
+1. Stamp animation
+1. Packaging
+  1. il Panino Dolce
+  1. Tea Cozy
+1. Print
+  1. Timon of Athens
+  1. Ugly Sweater Catalog
+  1. Type timeline
+1. Architectural Renderings
+
+### Inventory
 * Web
   * HMDA site
   * HMDA API docs site
