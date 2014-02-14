@@ -4,6 +4,9 @@ http://fortawesome.github.io/Font-Awesome/icons/
 http://responsive.gs/
 * Responsive Grid
 
+http://www.videojs.com/
+* HTML5 Video Player
+
 ***
 
 ## Tympanus demos
