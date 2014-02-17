@@ -5,7 +5,7 @@ http://responsive.gs/
 * Responsive Grid
 
 https://github.com/davatron5000/FitVids.js
-* Fluid-width HTML5 Video Player
+* Fluid-width Video Player
 
 ***
 
