@@ -7,6 +7,9 @@ http://responsive.gs/
 https://github.com/davatron5000/FitVids.js
 * Fluid-width Video Player
 
+https://github.com/OwlFonk/OwlCarousel
+* Responsive image carousel 
+
 ***
 
 ## Tympanus demos
