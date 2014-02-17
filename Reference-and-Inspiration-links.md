@@ -4,8 +4,8 @@ http://fortawesome.github.io/Font-Awesome/icons/
 http://responsive.gs/
 * Responsive Grid
 
-http://www.videojs.com/
-* HTML5 Video Player
+https://github.com/davatron5000/FitVids.js
+* Fluid-width HTML5 Video Player
 
 ***
 
